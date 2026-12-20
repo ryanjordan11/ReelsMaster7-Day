@@ -1,0 +1,8 @@
+{
+  "name": "Reels Master: 7-Day Video Clarity",
+  "description": "A conversational voice-to-voice coaching app by Seth Anderson. Master the algorithm, attention, and hooks through interactive 7-day course material.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": []
+}
